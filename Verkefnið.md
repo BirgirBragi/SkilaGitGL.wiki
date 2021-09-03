@@ -10,7 +10,7 @@
 
 3. Upptaka af spilun leiksins
 
-[]()
+[https://youtu.be/Ujdc2pw4wRw](https://youtu.be/Ujdc2pw4wRw)
 
 4. Síðan með WebGL
 
