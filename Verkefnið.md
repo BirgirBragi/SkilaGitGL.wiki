@@ -6,7 +6,7 @@
 
 2. Önnur gögn
 
-[]()
+[https://github.com/BirgirBragi/SkilaGitGL/tree/main/Gogn](https://github.com/BirgirBragi/SkilaGitGL/tree/main/Gogn)
 
 3. Upptaka af spilun leiksins
 
