@@ -12,6 +12,6 @@
 
 [https://youtu.be/Ujdc2pw4wRw](https://youtu.be/Ujdc2pw4wRw)
 
-4. Síðan með WebGL
+4. Síðan með WebGL (gat ekki gert webgl)
 
 [https://birgirbragi.github.io/SkilaGitGL/](https://birgirbragi.github.io/SkilaGitGL/)
